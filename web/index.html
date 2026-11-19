@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#0b0f14">
+<title>Type of the Undead</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="game"></canvas>
+
+  <div id="hud" class="hidden">
+    <div id="hearts"></div>
+    <div id="hud-mid"><span id="wave-label">WAVE 1</span><span id="combo"></span></div>
+    <div id="hud-right"><span id="score">0</span><button id="pause-btn" aria-label="Pause">II</button></div>
+  </div>
+
+  <div id="banner" class="hidden"></div>
+
+  <form id="type-bar" class="hidden" autocomplete="off" onsubmit="return false">
+    <input id="type-input" type="text" inputmode="text" enterkeyhint="send"
+      autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false"
+      placeholder="type the word…">
+    <span id="wpm">0 WPM</span>
+  </form>
+
+  <div id="menu" class="overlay">
+    <h1>TYPE OF THE<br><span>UNDEAD</span></h1>
+    <p class="tag">Type the word over a zombie's head to shoot it.</p>
+    <div class="difficulty">
+      <button data-diff="easy">Easy</button>
+      <button data-diff="normal" class="selected">Normal</button>
+      <button data-diff="hard">Hard</button>
+    </div>
+    <button id="start-btn" class="big">START</button>
+    <p id="best" class="small"></p>
+    <ul class="howto">
+      <li>Start typing a word, matching zombies light up.</li>
+      <li>Finish the word to fire. Case doesn't matter.</li>
+      <li>Swipe typing works. A wrong word + space clears.</li>
+      <li>Big ones take long words. Bosses take a whole phrase.</li>
+    </ul>
+  </div>
+
+  <div id="pause" class="overlay hidden">
+    <h2>PAUSED</h2>
+    <button id="resume-btn" class="big">RESUME</button>
+    <button id="quit-btn">Quit to menu</button>
+  </div>
+
+  <div id="over" class="overlay hidden">
+    <h2>YOU WERE EATEN</h2>
+    <div id="stats"></div>
+    <div id="practice"></div>
+    <button id="again-btn" class="big">PLAY AGAIN</button>
+    <button id="menu-btn">Menu</button>
+  </div>
+</div>
+<script src="words.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
