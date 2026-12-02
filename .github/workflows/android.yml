@@ -21,3 +21,7 @@ jobs:
         with:
           name: type-of-the-undead-debug-apk
           path: app/build/outputs/apk/debug/*.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: corehud-theme-debug-apk
+          path: theme-app/build/outputs/apk/debug/*.apk

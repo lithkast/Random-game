@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CORE//HUD</string>
+    <string name="wallpaper_name">CORE//HUD Combat Boot</string>
+    <string name="wallpaper_desc">Mech HUD that runs a boot sequence every time you wake or unfold the phone.</string>
+</resources>

@@ -6,4 +6,4 @@ dependencyResolutionManagement {
     repositories { google(); mavenCentral() }
 }
 rootProject.name = "TypeOfTheUndead"
-include(":app")
+include(":app", ":theme-app")

@@ -320,8 +320,8 @@ def build_walls():
 
 def encode(path, W, H, frames):
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium",
-           "-crf", "21", "-pix_fmt", "yuv420p", "-movflags", "+faststart", path]
+           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "slow",
+           "-crf", "27", "-pix_fmt", "yuv420p", "-movflags", "+faststart", path]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i, f in enumerate(frames):
         p.stdin.write(f.tobytes())
